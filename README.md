@@ -1,5 +1,7 @@
 # Company story from filings
 
+**Live page:** https://filing-story.vercel.app
+
 This page turns a company's official filings (a JSON file) into a story a business owner can read in one minute.
 It is also useful for CAs and lawyers, because every figure can be traced back to its filing.
 
